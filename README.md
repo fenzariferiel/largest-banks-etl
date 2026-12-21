@@ -23,7 +23,7 @@ Python · pandas · requests · BeautifulSoup · NumPy · SQLite · SQL
 
 Work in progress — functions are added one by one as I rebuild and test them:
 
-- [ ] `log_progress`
+- [x] `log_progress`
 - [ ] `extract`
 - [ ] `transform`
 - [ ] `load_to_csv`
