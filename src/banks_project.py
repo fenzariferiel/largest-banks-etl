@@ -34,7 +34,7 @@ def extract(url):
         if len(col) != 0:
             data_dict = {
                 "Name": col[0].text.strip(),
-                "MC_USD_Billion": float(col[1].text.strip())
+                "MC_USD_Billion": float(col[2].text.strip())
             }
             df1 = pd.DataFrame(data_dict, index=[0])
             df = pd.concat([df, df1], ignore_index=True)
@@ -43,5 +43,7 @@ def extract(url):
 
 
 log_progress("Starting the banks project script...")
+log_progress("Data extraction started")
 banks_df = extract("https://en.wikipedia.org/wiki/List_of_largest_banks")
+log_progress("Data extraction completed")
 print(banks_df)
